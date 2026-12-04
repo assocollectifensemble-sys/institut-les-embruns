@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Institut Les Embruns · Kobido et soins visage à L'Étang-Salé-les-Bains</title>
+<meta name="description" content="Institut de beauté à L'Étang-Salé-les-Bains : Authentique Kobido® par une praticienne certifiée, soins visage Phytocéane, Néolift, épilations, bons cadeaux. Sur rendez-vous.">
+<meta property="og:title" content="Institut Les Embruns · L'Étang-Salé-les-Bains">
+<meta property="og:description" content="Kobido, soins visage, massages et épilations, sur rendez-vous.">
+<meta property="og:url" content="https://institut-les-embruns.re/">
+<meta property="og:image" content="https://institut-les-embruns.re/img/kobido-poster.webp">
+<link rel="canonical" href="https://institut-les-embruns.re/">
+<link rel="icon" href="img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Karla:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ecume:#f4f1ec;--sable:#ebe2d6;--lagon:#2f6f73;--lagon-f:#1f4c50;--rose:#e9c9c4;--encre:#22312f;--gris:#535d5b;--trait:#ddd3c6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Karla",system-ui,sans-serif;background:var(--ecume);color:var(--encre);line-height:1.65;overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1080px,92vw);margin:auto}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:400;line-height:1.1}
+h2{font-size:clamp(2rem,4.6vw,3rem)}
+em{font-style:italic;color:var(--lagon)}
+.sur{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--lagon);margin-bottom:.7rem}
+.lead{color:var(--gris);font-size:1.08rem;max-width:58ch;margin-top:1rem}
+section{padding:clamp(3.5rem,9vh,5.5rem) 0}
+.infos{background:var(--rose);font-size:.88rem;text-align:center;padding:.55rem 1rem}
+.infos a{font-weight:600;color:var(--lagon-f);display:inline-block;padding:.3rem 0}
+.barre{position:sticky;top:0;z-index:20;background:rgba(244,241,236,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--trait)}
+.barre .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:62px}
+.barre img{height:50px;width:auto}
+.barre .wrap>a:first-child{display:block;flex-shrink:0}
+.barre nav{display:flex;gap:1.3rem;font-size:.9rem}
+.barre nav a{text-decoration:none;color:var(--gris)}
+.barre nav a:hover{color:var(--lagon-f)}
+.mini{display:inline-flex;align-items:center;min-height:44px;background:var(--lagon);color:#fff;text-decoration:none;border-radius:999px;padding:.5rem 1.1rem;font-weight:600;font-size:.85rem;white-space:nowrap}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.8rem 1.6rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid var(--lagon);transition:background .3s,transform .3s;cursor:pointer;font-family:inherit}
+.btn.plein{background:var(--lagon);color:#fff}.btn.plein:hover{background:var(--lagon-f);transform:translateY(-2px)}
+.btn.ligne{background:transparent;color:var(--lagon-f)}.btn.ligne:hover{background:#fff}
+.btn:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--lagon);outline-offset:3px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--ecume),var(--sable))}
+.hero .g{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center;padding:clamp(3rem,8vh,5.5rem) 0 clamp(5rem,12vh,7rem)}
+.hero h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+.badge{display:inline-block;margin-top:1.2rem;padding:.45rem 1rem;border-radius:999px;background:#fff;border:1px solid var(--trait);font-size:.88rem;color:var(--lagon-f)}
+.hero .g{grid-template-columns:1fr 1.05fr}
+.hero .video{position:relative}
+.hero .video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:26px;background:#0d2224;box-shadow:0 18px 40px -22px rgba(31,76,80,.55)}
+.voir{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;margin-top:.8rem;padding:.4rem 1rem;border-radius:999px;border:1px solid var(--trait);background:#fff;color:var(--lagon-f);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}
+.voir:hover{border-color:var(--lagon)}
+.voir span{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--lagon-f);color:#fff;font-size:.7rem}
+.legende{font-size:.85rem;color:var(--gris);margin-top:.3rem}
+dialog.film{border:0;padding:0;background:transparent;width:min(960px,94vw);max-width:none}
+dialog.film::backdrop{background:rgba(13,34,36,.86)}
+dialog.film video{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;background:#000}
+dialog.film .fermer{display:block;margin:0 0 .6rem auto;min-height:44px;padding:.4rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font:inherit;cursor:pointer}
+.wa{font-size:.88rem;color:var(--gris);margin-top:.6rem}
+.wa a{display:inline-block;padding:.6rem 0;color:var(--lagon-f);font-weight:600}
+.vagues{position:absolute;left:0;right:0;bottom:-1px;height:90px;pointer-events:none}
+.vagues path{animation:houle 9s ease-in-out infinite alternate}
+@keyframes houle{to{transform:translateX(-50px)}}
+.kobido{background:var(--lagon-f);color:var(--ecume)}
+.kobido .sur{color:var(--rose)}
+.kobido h2 em,.kobido h3 em{color:var(--rose)}
+.kobido .lead{color:#cfdedc}
+.kob-g{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.cert{margin:0}
+.cert figcaption{margin-top:.7rem;font-size:.85rem;color:#cfdedc;text-align:center}
+.hero .badge{margin-top:1rem}
+.cert img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;max-height:440px;width:100%;height:auto}
+.cert-txt{margin-top:1.2rem;padding-left:1rem;border-left:3px solid var(--rose);color:#e6efee}
+.voir.sombre{background:transparent;color:var(--ecume);border-color:rgba(244,241,236,.45);text-decoration:none;margin-top:1.2rem}
+.fiches{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.fiche{border:1px solid rgba(233,201,196,.35);border-radius:20px;padding:1.8rem;position:relative}
+.fiche.sig{background:rgba(255,255,255,.06);border-color:var(--rose)}
+.fiche .tag{position:absolute;top:-.8rem;left:1.5rem;background:var(--rose);color:var(--lagon-f);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;padding:.25rem .8rem;border-radius:999px}
+.fiche .t{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.fiche h3{font-size:1.55rem}
+.fiche .prix{font-family:"Fraunces",serif;font-size:1.9rem;color:var(--rose)}
+.fiche .duree{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:#a9c4c1}
+.fiche p{color:#cfdedc;margin:.7rem 0}
+.fiche ul{list-style:none;display:grid;gap:.35rem}
+.fiche li{padding-left:1.2rem;position:relative;color:#e8efee;font-size:.96rem}
+.fiche li::before{content:"";position:absolute;left:0;top:.7em;width:.5rem;height:1px;background:var(--rose)}
+.bf-intro{margin-top:3rem;color:#cfdedc;max-width:62ch}
+.bf-intro b{color:#fff;font-weight:600}
+.bienfaits{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1.4rem}
+.bienfaits div{border-top:1px solid rgba(233,201,196,.4);padding-top:1rem}
+.bienfaits h3{font-size:1.3rem;color:var(--rose);margin-bottom:.5rem}
+.bienfaits ul{list-style:none;color:#cfdedc;display:grid;gap:.6rem}
+.bienfaits li b{color:#fff;font-weight:600}
+.avant{margin-top:3rem;background:var(--ecume);color:var(--encre);border-radius:20px;padding:clamp(1.5rem,4vw,2.4rem)}
+.avant h3{font-size:1.5rem}
+.avant ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.2rem;counter-reset:a}
+.avant li{counter-increment:a}
+.avant li::before{content:counter(a,upper-roman);display:block;font-family:"Fraunces",serif;color:var(--lagon);font-size:1.1rem}
+.avant b{font-family:"Fraunces",serif;font-weight:400;font-style:italic;font-size:1.15rem;display:block}
+.avant span{color:var(--gris);font-size:.95rem}
+.moment .cartes{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2rem}
+.carte{background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.carte .imgs{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:minmax(0,1fr);gap:4px;height:240px;overflow:hidden}
+.carte .imgs img{width:100%;height:100%;min-height:0;object-fit:cover}
+.carte .c{padding:1.5rem 1.6rem 1.8rem}
+.carte h3{font-size:1.6rem}
+.carte .meta{font-family:"Fraunces",serif;color:var(--lagon);font-size:1.2rem;margin-top:.2rem}
+.carte p{color:var(--gris);margin-top:.6rem;font-size:.97rem}
+.carte ul{margin:.7rem 0 0 1.1rem;color:var(--gris);font-size:.95rem}
+.carte li b{color:var(--lagon-f);font-size:1.02rem}
+.tarifs{background:var(--sable)}
+.acc{margin-top:2rem;border-top:1px solid #cfc3b3}
+details{border-bottom:1px solid #cfc3b3}
+summary{list-style:none;cursor:pointer;padding:1.15rem .2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:"Fraunces",serif;font-size:1.35rem}
+summary::-webkit-details-marker{display:none}
+summary small{font-family:"Karla",sans-serif;font-size:.85rem;color:var(--gris);margin-left:.6rem}
+summary::after{content:"+";font-family:"Karla",sans-serif;font-size:1.6rem;color:var(--lagon);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+.lignes{padding:0 .2rem 1.4rem;display:grid;gap:1rem}
+.l{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem}
+.l b{font-weight:600}
+.l .p{font-family:"Fraunces",serif;color:var(--lagon-f);font-size:1.1rem;white-space:nowrap}
+.l .d{grid-column:1/-1;color:var(--gris);font-size:.93rem}
+.l .d i{color:var(--lagon)}
+.l .bf{display:block;margin-top:.15rem;color:var(--lagon-f)}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:.5rem 2.5rem}
+.note{font-size:.9rem;color:var(--gris);margin-top:1.2rem}
+.cadeau .g{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.cadeau .vis{border-radius:20px;box-shadow:0 18px 40px rgba(31,76,80,.18);transform:rotate(-2deg)}
+form{margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+label{display:grid;gap:.3rem;font-size:.85rem;font-weight:600;color:var(--lagon-f)}
+label.full{grid-column:1/-1}
+input,select{font:inherit;font-weight:400;padding:.75rem .9rem;border:1px solid #cfc3b3;border-radius:12px;background:#fff;color:var(--encre);width:100%}
+form .btns{grid-column:1/-1;margin-top:.4rem}
+.etapes{margin-top:1.2rem;color:var(--gris);font-size:.93rem;display:grid;gap:.3rem}
+.boutique{background:#fff}
+.gamme{margin-top:2.2rem}
+.gamme h3{font-size:1.6rem}
+.phyto{background:var(--ecume);border-radius:24px;padding:clamp(1.3rem,3vw,2.2rem)}
+.gtete{display:grid;grid-template-columns:.9fr 1.1fr;gap:1.6rem;align-items:start}
+.gtete p{color:var(--gris);margin-top:.5rem}
+.gtete p b{color:var(--lagon-f)}
+.engag{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1.2rem;font-size:.92rem;color:var(--gris)}
+.engag li b{display:block;color:var(--encre)}
+.noel{margin-top:1.6rem;background:#fff;border-radius:18px;padding:1.2rem 1.4rem;border-left:4px solid var(--rose)}
+.noel h4{font-family:'Fraunces',serif;font-weight:500;font-size:1.3rem}
+.noel ul{margin:.6rem 0 0 1.1rem;display:grid;gap:.35rem}
+.produits{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:1.4rem}
+.produit{background:#fff;border-radius:16px;padding:.7rem .7rem 1rem;display:flex;flex-direction:column}
+
+.produit img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:12px;background:#fcf3ee}
+.pastille{align-self:flex-start;margin-top:.7rem;background:var(--rose);color:var(--lagon-f);font-size:.72rem;font-weight:700;padding:.2rem .65rem;border-radius:999px}
+.produit h4{font-family:'Karla',sans-serif;font-size:.95rem;font-weight:600;line-height:1.3;margin-top:.5rem}
+.gm{font-size:.82rem;color:var(--lagon);margin-top:.2rem}
+.px{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;margin-top:auto;padding-top:.6rem;font-size:.85rem;color:var(--gris)}
+.px b{font-family:'Fraunces',serif;font-weight:500;font-size:1.1rem;color:var(--lagon-f)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.mini-g{display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;border:1px solid var(--trait);border-radius:20px;padding:1.2rem}
+.mini-g img{width:100%;height:auto;aspect-ratio:1;border-radius:14px}
+.mini-g p{color:var(--gris);font-size:.94rem;margin-top:.4rem}
+.mini-g p.gm{color:var(--lagon);font-weight:600;font-size:.88rem}
+.partenaires{margin-top:1.6rem;text-align:center;color:var(--gris);font-size:.94rem}
+.note5{display:flex;align-items:baseline;gap:.8rem;margin-top:.4rem;flex-wrap:wrap}
+.note5 b{font-family:"Fraunces",serif;font-size:3rem;color:var(--lagon-f);font-weight:400}
+.etoiles{color:#9c6f2a;letter-spacing:.15em}
+.avis .g{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2rem}
+blockquote{background:#fff;border-radius:18px;padding:1.5rem;font-size:.98rem}
+blockquote cite{display:block;margin-top:.8rem;font-style:normal;font-size:.85rem;color:var(--gris)}
+.pratique{background:var(--lagon-f);color:var(--ecume)}
+.pratique .sur{color:var(--rose)}
+.pratique h2 em{color:var(--rose)}
+.pratique .g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+.pratique .tel{font-family:"Fraunces",serif;font-size:clamp(2rem,5vw,2.8rem);color:#fff;text-decoration:none;display:block;margin-top:1rem}
+.pratique address{font-style:normal;margin-top:1rem;color:#cfdedc}
+.horaires{margin-top:1.4rem;display:grid;gap:.35rem;color:#cfdedc}
+.horaires b{color:#fff;font-weight:600;display:inline-block;min-width:9.5rem}
+.pratique .btn.plein{background:var(--rose);color:var(--lagon-f);border-color:var(--rose)}
+.pratique .btn.ligne{color:#fff;border-color:#cfdedc}
+.pratique .btn.ligne:hover{background:rgba(255,255,255,.08)}
+.pratique iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:20px}
+footer{padding:1.8rem 0;font-size:.82rem;color:var(--gris);text-align:center}
+footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
+.rev{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s}.rev.vu{opacity:1;transform:none}
+@media (max-width:860px){
+ .barre nav{display:none}
+ .hero .g,.kob-g,.fiches,.moment .cartes,.cadeau .g,.pratique .g,.bienfaits{grid-template-columns:1fr}
+ .hero .g{padding-top:2rem}
+ .avant ol,.avis .g,.gtete,.duo,.engag,.deux{grid-template-columns:1fr}
+ .produits{grid-template-columns:1fr 1fr;gap:.8rem}
+ .produit:last-child{grid-column:span 2;display:grid;grid-template-columns:44% 1fr;column-gap:.9rem;align-items:center}
+ .produit:last-child img{grid-row:span 5}
+ .mini-g{grid-template-columns:110px 1fr;gap:1rem}
+ form{grid-template-columns:1fr}
+ .cert img{max-height:320px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="infos">Sur rendez-vous · Pause des fêtes du 23 décembre au 9 janvier : <a href="#cadeau">pensez au bon cadeau</a></div>
+
+<div class="barre">
+ <div class="wrap">
+  <a href="#haut" aria-label="Institut Les Embruns, retour en haut"><img src="img/logo.svg" alt="Institut Les Embruns" width="138" height="50"></a>
+  <nav aria-label="Sections"><a href="#kobido">Kobido</a><a href="#tarifs">Soins &amp; tarifs</a><a href="#cadeau">Bons cadeaux</a><a href="#boutique">Boutique</a><a href="#pratique">Infos</a></nav>
+  <a class="mini" href="#pratique">Rendez-vous</a>
+ </div>
+</div>
+
+<header class="hero" id="haut">
+ <div class="wrap g">
+  <div>
+   <p class="sur">Institut de beauté · L'Étang-Salé-les-Bains</p>
+   <h1>Institut <em>Les Embruns</em></h1>
+   <p class="lead">Kobido, soins du visage, massages et épilations, tout près de l'océan. Je vous reçois sur rendez-vous et je prends tout le temps qu'il faut pour vous.</p>
+   <div class="btns">
+    <a class="btn plein" href="sms:+262693464351">Envoyer un message</a>
+    <a class="btn ligne" href="tel:+262693464351">Appeler</a>
+   </div>
+   <p class="wa">Plutôt WhatsApp ? <a href="https://wa.me/262693464351">Écrire sur WhatsApp</a></p>
+  </div>
+  <div class="video">
+   <video id="vhero" autoplay muted loop playsinline preload="metadata" poster="img/kobido-poster.webp" width="720" height="406" aria-label="Extrait : je pratique le Kobido à l'institut"><source src="video/kobido-boucle.mp4" type="video/mp4"></video>
+   <span class="badge">Praticienne certifiée en Authentique Kobido®</span>
+   <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('vhero');v.removeAttribute('autoplay');v.pause()}</script>
+   <button class="voir" type="button" id="voir"><span aria-hidden="true">▶</span>Voir le soin en entier (avec le son)</button>
+   <p class="legende">Je pratique le Kobido à l'institut.</p>
+  </div>
+ </div>
+ <svg class="vagues" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C240 15 480 85 720 50 S1200 15 1500 50 V90 H0Z" fill="rgba(47,111,115,.12)"/><path d="M0 68 C260 45 520 95 760 68 S1220 45 1500 68 V90 H0Z" fill="#1f4c50"/></svg>
+</header>
+
+<section class="kobido" id="kobido">
+ <div class="wrap">
+  <div class="kob-g">
+   <div class="rev">
+    <p class="sur">Le soin signature</p>
+    <h2>Le <em>Kobido®</em>, l'art japonais du geste</h2>
+    <p class="lead">Né au Japon il y a plus de cinq siècles, le Kobido est un massage du visage d'une grande précision. Lissages, pressions, pétrissages, drainages et percussions s'enchaînent comme une chorégraphie, avec une grande douceur. On entretient les muscles du corps : ici, ce sont ceux du visage qui reçoivent toute l'attention.</p>
+    <p class="cert-txt">Je pratique le massage <b>Authentique Kobido®</b>. Je suis praticienne certifiée, formée à l'École du Kobido®.</p>
+    <a class="voir sombre" href="#haut">Revoir le soin en vidéo</a>
+   </div>
+   <figure class="cert rev">
+    <img src="img/certificat.webp" alt="Remise de mon certificat de praticienne en Authentique Kobido®" loading="lazy" width="900" height="1200">
+    <figcaption>Formée auprès de Nathalie Mèmeteau, maître-enseignante de l'École du Kobido®.</figcaption>
+   </figure>
+  </div>
+  <div class="fiches">
+   <article class="fiche rev">
+    <div class="t"><div><p class="duree">1 heure</p><h3>Kobido® <em>Essentiel</em></h3></div><span class="prix">95 €</span></div>
+    <p>Le massage du visage, au cœur du Kobido : idéal pour une première découverte, ou pour entretenir l'éclat entre deux séances.</p>
+    <ul>
+     <li>Accueil à la japonaise, serviette chaude</li>
+     <li>Massage Kobido du visage</li>
+     <li>Réveil de la microcirculation</li>
+     <li>Soin de clôture apaisant</li>
+    </ul>
+   </article>
+   <article class="fiche sig rev">
+    <div class="t"><div><p class="duree">1 h 30</p><h3>Kobido® <em>Signature</em></h3></div><span class="prix">125 €</span></div>
+    <p>Le geste part du cou et du décolleté, puis remonte vers le visage. Un effet liftant naturel, et un moment hors du temps.</p>
+    <ul>
+     <li>Accueil à la japonaise, serviette chaude</li>
+     <li>Massage du cou, du décolleté et du visage</li>
+     <li>Drainage et stimulation des points de pression</li>
+     <li>Soin de clôture apaisant</li>
+    </ul>
+   </article>
+   <article class="fiche rev">
+    <div class="t"><div><p class="duree">Soin + 1 h de massage</p><h3>Kobido® <em>Premium</em></h3></div><span class="prix">135 €</span></div>
+    <p>Votre peau est d'abord préparée en douceur, puis vient le massage Kobido du visage.</p>
+    <ul>
+     <li>Nettoyage de peau</li>
+     <li>Gommage</li>
+     <li>Masque</li>
+     <li>1 h de massage Kobido du visage</li>
+    </ul>
+   </article>
+  </div>
+
+  <p class="bf-intro rev">Vous découvrez le Kobido ? Ce massage du visage prend soin de <b>votre beauté</b> comme de <b>votre bien-être</b>, en douceur.</p>
+  <div class="bienfaits rev">
+   <div><h3>Beauté</h3><ul>
+    <li><b>Un effet liftant naturel</b> : le visage gagne en tonicité et en fermeté.</li>
+    <li><b>Rides et ridules lissées</b> : le massage aide la peau à retrouver douceur et souplesse.</li>
+    <li><b>Un teint éclatant</b> dès la fin de la séance, avec une belle lumière naturelle.</li>
+    <li><b>Une peau repulpée et hydratée</b>, mieux oxygénée et nourrie.</li>
+   </ul></div>
+   <div><h3>Santé &amp; vitalité</h3><ul>
+    <li><b>Un drainage lymphatique</b> qui aide à atténuer poches et cernes : votre regard paraît plus frais.</li>
+    <li><b>Une microcirculation activée</b>, qui favorise l'oxygénation de la peau.</li>
+    <li><b>Des tensions relâchées</b> : visage, nuque et épaules se détendent.</li>
+   </ul></div>
+  </div>
+
+  <div class="avant rev">
+   <p class="sur">Avant votre séance</p>
+   <h3>Trois attentions pour en profiter pleinement</h3>
+   <ol>
+    <li><b>Venez démaquillée</b><span>si vous le pouvez. Dans tous les cas, votre peau est préparée avant le soin.</span></li>
+    <li><b>Parlez-moi de votre peau</b><span>un soin récent, une sensibilité particulière : le Kobido s'adapte à vous.</span></li>
+    <li><b>Offrez-vous un peu d'avance</b><span>quelques minutes pour poser votre journée et arriver tout en douceur.</span></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="moment" id="moment">
+ <div class="wrap">
+  <div class="rev"><p class="sur">Les soins du moment</p><h2>Deux parenthèses <em>de saison</em></h2></div>
+  <div class="cartes">
+   <article class="carte rev">
+    <!-- Jambes légères : la 2e image (menthe) laissera place à la photo du spray « Frissons glacés » envoyée par Léa -->
+    <div class="imgs"><img src="img/jambes.webp" alt="Jambes légères au bord de l'océan" loading="lazy" width="864" height="1080"><img src="img/menthe.webp" alt="Menthe fraîche, la fraîcheur du soin" loading="lazy" width="700" height="875"></div>
+    <div class="c">
+     <p class="sur">Cet été</p>
+     <h3>Jambes légères</h3>
+     <p class="meta">45 min · 65 €</p>
+     <p>Un drainage esthétique des jambes, suivi de l'enveloppement « Frissons glacés » d'Oxalia, à la vigne rouge, au marron d'Inde, au petit houx et au menthol naturel. Vos jambes retrouvent légèreté et fraîcheur.</p>
+     <ul><li><b>Modelage crânien de 10 minutes offert</b></li><li>La fraîcheur continue chez vous avec le spray « Frissons glacés »</li></ul>
+    </div>
+   </article>
+   <article class="carte rev">
+    <!-- Floralove : la photo du soin envoyée par Léa remplacera img/floralove.webp (ou rituel.webp), même cadre -->
+    <div class="imgs"><img src="img/rituel.webp" alt="Rituel de soin Fleur's" loading="lazy" width="880" height="1100"><img src="img/floralove.webp" alt="Soin Floralove de Fleur's" loading="lazy" width="568" height="568"></div>
+    <div class="c">
+     <p class="sur">Soin visage Fleur's</p>
+     <h3>Floralove</h3>
+     <p class="meta">1 h 10 · 99 €</p>
+     <p>Un soin visage tout en fleurs, adapté à chaque saison et à chaque moment de la vie, pour une peau lumineuse et hydratée. La routine Floralove se prolonge ensuite à la maison.</p>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="tarifs" id="tarifs">
+ <div class="wrap">
+  <div class="rev"><p class="sur">La carte</p><h2>Soins &amp; <em>tarifs</em></h2><p class="lead">Touchez une famille de soins pour voir le détail et les prix.</p></div>
+  <div class="acc rev">
+   <details>
+    <summary><span>Kobido®<small>massage japonais du visage</small></span></summary>
+    <div class="lignes">
+     <div class="l"><b>Kobido® Essentiel</b><span class="p">95 €</span><span class="d"><i>1 h.</i> Massage du visage.</span></div>
+     <div class="l"><b>Kobido Signature</b><span class="p">125 €</span><span class="d"><i>1 h 30.</i> Massage du cou, du décolleté et du visage.</span></div>
+     <div class="l"><b>Kobido Premium</b><span class="p">135 €</span><span class="d">Nettoyage, gommage, masque + 1 h de massage.</span></div>
+    </div>
+   </details>
+   <details>
+    <summary><span>Soins visage Phytocéane<small>les Destinations</small></span></summary>
+    <div class="lignes">
+     <div class="l"><b>Destination Océan</b><span class="p">99 €</span><span class="d"><i>1 h 20 · soin jeunesse.</i> À la criste marine et au wakamé bio, pour une peau visiblement plus jeune.</span></div>
+     <div class="l"><b>Destination Dunes</b><span class="p">85 €</span><span class="d"><i>1 h · éclat et taches.</i> Au lys des sables bio : un teint lumineux et unifié.</span></div>
+     <div class="l"><b>Destination Jaïpur</b><span class="p">85 €</span><span class="d"><i>1 h · peaux sèches.</i> À l'huile de carthame bio, un soin profondément nourrissant.</span></div>
+     <div class="l"><b>Destination Fjord</b><span class="p">85 €</span><span class="d"><i>1 h · peaux déshydratées.</i> À l'eau d'Islande : une peau oxygénée, fraîche et éclatante.</span></div>
+     <div class="l"><b>Destination Patagonia</b><span class="p">80 €</span><span class="d"><i>1 h · peaux mixtes à grasses.</i> Au maté bio : une peau nette et purifiée.</span></div>
+     <div class="l"><b>Destination Yucatan</b><span class="p">80 €</span><span class="d"><i>1 h · peaux sensibles.</i> À l'aloe vera bio : une peau apaisée et confortable.</span></div>
+     <div class="l"><b>Destination Shirakami</b><span class="p">80 €</span><span class="d"><i>1 h · peaux déshydratées.</i> À l'eau d'Aosa bio, un soin hydratant et sensoriel.</span></div>
+     <div class="l"><b>Précision regard</b><span class="p">30 €</span><span class="d"><i>20 min.</i> Un contour des yeux reposé et lissé. En complément de votre soin visage ou seul, et aussi en cure.</span></div>
+    </div>
+   </details>
+   <details>
+    <summary><span>Soins visage Les Embruns</span></summary>
+    <div class="lignes">
+     <div class="l"><b>Bulle de bien-être</b><span class="p">125 €</span><span class="d"><i>1 h 30.</i> Un soin du visage et un modelage du corps, ajustés à vos envies.</span></div>
+     <div class="l"><b>Soin visage spécial ado</b><span class="p">65 €</span><span class="d"><i>1 h.</i> Une peau nette et lumineuse, et les bons gestes à garder à la maison.</span></div>
+     <div class="l"><b>Les Embruns désaltérant</b><span class="p">53 €</span><span class="d"><i>40 min.</i> Un effet bonne mine immédiat.</span></div>
+    </div>
+   </details>
+   <details>
+    <summary><span>Néolift anti-âge<small>technologie Bloomea</small></span></summary>
+    <div class="lignes">
+     <div class="l"><b>Global anti-âge avec masque</b><span class="p">139 €</span><span class="d"><i>1 h 30 · visage, cou et décolleté.</i> Nettoyage de peau, gommage, Néolift et masque. Cure de 6 séances : 820 €.</span></div>
+     <div class="l"><b>Visage, ou cou &amp; décolleté, avec masque</b><span class="p">95 €</span><span class="d"><i>50 min.</i> Cure de 6 séances : 520 €.</span></div>
+     <div class="l"><b>Express visage</b><span class="p">69 €</span><span class="d"><i>30 min.</i> Cure de 6 séances : 390 €.</span></div>
+     <p class="note">Une peau drainée et éclatante, des traits lissés, des contours liftés et raffermis.</p>
+    </div>
+   </details>
+   <details>
+    <summary><span>Massages &amp; bien-être</span></summary>
+    <div class="lignes">
+     <div class="l"><b>Massage Les Embruns</b><span class="p">119 €</span><span class="d"><i>1 h 20 · le massage signature.</i> Des gestes continus comme des vagues douces, pour retrouver une belle sensation d'équilibre.<span class="bf">Pour vous ressourcer pleinement, du corps à l'esprit.</span></span></div>
+     <div class="l"><b>Destination Bali</b><span class="p">80 €</span><span class="d"><i>1 h.</i> Enveloppement du corps puis massage nourrissant au jasmin.<span class="bf">Un massage délassant ; avec l'enveloppement, votre peau ressort hydratée et nourrie.</span></span></div>
+     <div class="l"><b>Destination Émeraude</b><span class="p">80 €</span><span class="d"><i>1 h.</i> Massage relaxant au thé vert bio et aux pierres chaudes.<span class="bf">Pour vous laisser envelopper par la chaleur et vous détendre en profondeur.</span></span></div>
+     <div class="l"><b>Massage corps harmonisant</b><span class="p">75 €</span><span class="d"><i>1 h.</i> Un lâcher-prise total, pour le corps comme pour l'esprit.<span class="bf">Pour relâcher les tensions et retrouver un esprit apaisé.</span></span></div>
+     <div class="l"><b>Modelage du cuir chevelu</b><span class="p">65 €</span><span class="d"><i>50 min.</i> Évacue stress et fatigue.</span></div>
+    </div>
+   </details>
+   <details>
+    <summary><span>Épilations &amp; forfaits</span></summary>
+    <div class="lignes">
+     <div class="deux">
+      <div class="l"><b>Sourcils</b><span class="p">11 €</span></div>
+      <div class="l"><b>Création ligne sourcils</b><span class="p">14 €</span></div>
+      <div class="l"><b>Lèvre</b><span class="p">7 €</span></div>
+      <div class="l"><b>Menton</b><span class="p">7 €</span></div>
+      <div class="l"><b>Visage</b><span class="p">29 €</span></div>
+      <div class="l"><b>Aisselles</b><span class="p">15 €</span></div>
+      <div class="l"><b>Bras</b><span class="p">22 €</span></div>
+      <div class="l"><b>Arrière des cuisses</b><span class="p">10 €</span></div>
+      <div class="l"><b>½ jambes ou cuisses</b><span class="p">19 €</span></div>
+      <div class="l"><b>Jambes complètes</b><span class="p">30 €</span></div>
+      <div class="l"><b>Maillot simple</b><span class="p">16 €</span></div>
+      <div class="l"><b>Maillot échancré</b><span class="p">20 €</span></div>
+      <div class="l"><b>Maillot semi ou intégral</b><span class="p">28 €</span></div>
+      <div class="l"><b>SIF</b><span class="p">7 €</span></div>
+     </div>
+     <p class="sur" style="margin-top:1rem">Les forfaits</p>
+     <div class="l"><b>Aisselles · ½ jambes · maillot intégral</b><span class="p">58 €</span></div>
+     <div class="l"><b>Aisselles · jambes complètes · maillot intégral</b><span class="p">69 €</span></div>
+     <div class="l"><b>Aisselles · jambes complètes · maillot échancré · sourcils · lèvre</b><span class="p">78 €</span></div>
+    </div>
+   </details>
+   <details>
+    <summary><span>Beauté du regard</span></summary>
+    <div class="lignes">
+     <div class="l"><b>Teinture des sourcils ou des cils</b><span class="p">15 €</span></div>
+     <div class="l"><b>Teinture des sourcils et des cils</b><span class="p">27 €</span></div>
+    </div>
+   </details>
+  </div>
+  <p class="note rev">Le détail des soins Kobido et des soins du moment vous attend plus haut. Une question sur un soin ? Je vous conseille avec plaisir par message.</p>
+ </div>
+</section>
+
+<section class="cadeau" id="cadeau">
+ <div class="wrap g">
+  <img class="vis rev" src="img/bon-cadeau.webp" alt="Bon cadeau de l'Institut Les Embruns" loading="lazy" width="1000" height="710">
+  <div class="rev">
+   <p class="sur">Bons cadeaux</p>
+   <h2>Offrez un moment <em>de douceur</em></h2>
+   <p class="lead">Un soin ou un montant au choix, valable 4 mois. Remplissez ces quelques lignes : je reçois votre demande et je vous envoie tout pour la finaliser.</p>
+   <form id="fcadeau">
+    <label class="full">Ce que vous offrez
+     <select name="quoi" required>
+      <option value="">Choisir…</option>
+      <option>Kobido® Essentiel · 1 h · 95 €</option>
+      <option>Kobido Signature · 1 h 30 · 125 €</option>
+      <option>Kobido Premium · 135 €</option>
+      <option>Un soin visage Destination</option>
+      <option>Massage Les Embruns · 1 h 20 · 119 €</option>
+      <option>Un montant libre</option>
+      <option>J'aimerais un conseil</option>
+     </select>
+    </label>
+    <label>Votre prénom<input name="de" autocomplete="given-name" required></label>
+    <label>Pour qui ?<input name="pour" placeholder="Prénom de la personne"></label>
+    <label class="full">Montant (pour un montant libre)<input name="montant" inputmode="numeric" placeholder="ex. 80 €"></label>
+    <div class="btns">
+     <button class="btn plein" type="submit" data-canal="sms">Envoyer ma demande</button>
+     <button class="btn ligne" type="submit" data-canal="wa">Par WhatsApp</button>
+    </div>
+   </form>
+   <div class="etapes">
+    <span>1. Votre demande m'arrive directement.</span>
+    <span>2. Vous réglez par simple virement.</span>
+    <span>3. Votre bon arrive, prêt à offrir.</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="boutique" id="boutique">
+ <div class="wrap">
+  <div class="rev"><p class="sur">Nos gammes · la boutique</p><h2>Vos soins, <em>à la maison</em></h2><p class="lead">J'ai choisi trois maisons pour leur qualité : Phytocéane, Fleur's et Midi12. Ce sont les produits que j'utilise en cabine, et vous les retrouvez à l'institut pour prolonger chaque soin chez vous. Je vous aide à choisir la routine faite pour votre peau.</p></div>
+
+  <div class="gamme phyto rev">
+   <div class="gtete">
+    <div>
+     <p class="sur">Gamme corps et visage</p>
+     <h3>Phytocéane</h3>
+     <p>Une marque bretonne de soins inspirés de la nature, pensée comme un voyage : chaque « Destination » (Océan, Dunes, Jaïpur, Costa Rica, Zanzibar…) a ses textures et ses parfums. <b>À l'institut, au prix métropole</b>.</p>
+    </div>
+    <ul class="engag">
+     <li><b>Ingrédients naturels et bio</b>cultivés durablement, sourcés de façon éthique, récoltés à la main.</li>
+     <li><b>Formules soignées</b>une haute naturalité, 90 % de références vegan, testées sous contrôle dermatologique.</li>
+     <li><b>Production responsable</b>énergies renouvelables, eaux épurées par des jardins filtrants, site certifié EcoVadis Gold.</li>
+     <li><b>Emballages éco-conçus</b>verre recyclable, bois et papiers certifiés FSC.</li>
+    </ul>
+   </div>
+   <div class="noel">
+    <p class="sur">Les offres des fêtes</p>
+    <h4>Un cadeau glissé dans votre sac</h4>
+    <ul>
+     <li><b>Destination Costa Rica</b> : pour l'achat d'une brume pour le corps ou d'un soin nutritif pour le corps, <b>un savon offert</b>.</li>
+     <li><b>Destination Zanzibar</b> : pour l'achat d'une brume pour le corps ou d'une crème lactée, <b>une gelée de douche fondante offerte</b>.</li>
+    </ul>
+   </div>
+   <div class="produits">
+    <article class="produit">
+     <img src="img/produits/brume-goyave.webp" alt="Brume hydratante corps à la goyave Phytocéane" loading="lazy" width="600" height="600">
+     <span class="pastille">Offre des fêtes</span>
+     <h4>Brume hydratante corps à la goyave</h4>
+     <p class="gm">Destination Costa Rica</p>
+     <p class="px"><span>100 ml</span><b>39 €</b></p>
+    </article>
+    <article class="produit">
+     <img src="img/produits/soin-nutritif-goyave.webp" alt="Soin nutritif corps à la goyave Phytocéane" loading="lazy" width="600" height="600">
+     <span class="pastille">Offre des fêtes</span>
+     <h4>Soin nutritif corps à la goyave</h4>
+     <p class="gm">Destination Costa Rica</p>
+     <p class="px"><span>150 ml</span><b>42,65 €</b></p>
+    </article>
+    <article class="produit">
+     <img src="img/produits/brume-coco.webp" alt="Brume hydratante corps à l'eau de coco bio Phytocéane" loading="lazy" width="600" height="600">
+     <span class="pastille">Offre des fêtes</span>
+     <h4>Brume hydratante corps à l'eau de coco bio</h4>
+     <p class="gm">Destination Zanzibar</p>
+     <p class="px"><span>100 ml</span><b>39 €</b></p>
+    </article>
+    <article class="produit">
+     <img src="img/produits/creme-lactee.webp" alt="Crème lactée hydratante corps Phytocéane" loading="lazy" width="600" height="600">
+     <span class="pastille">Offre des fêtes</span>
+     <h4>Crème lactée hydratante corps</h4>
+     <p class="gm">Destination Zanzibar</p>
+     <p class="px"><span>150 ml</span><b>34 €</b></p>
+    </article>
+    <article class="produit">
+     <img src="img/produits/gelee-douche.webp" alt="Gelée de douche fondante Zanzibar Phytocéane" loading="lazy" width="600" height="600">
+     <span class="pastille">Offerte à Noël</span>
+     <h4>Gelée de douche fondante</h4>
+     <p class="gm">Destination Zanzibar</p>
+     <p class="px"><span>150 ml</span><b>Offerte</b></p>
+    </article>
+    <article class="produit">
+     <img src="img/produits/savon-goyave.webp" alt="Savon mains et corps Phytocéane" loading="lazy" width="600" height="600">
+     <span class="pastille">Offert à Noël</span>
+     <h4>Savon mains et corps</h4>
+     <p class="gm">Destination Costa Rica</p>
+     <p class="px"><span>100 g</span><b>Offert</b></p>
+    </article>
+   </div>
+  </div>
+
+  <div class="duo">
+   <article class="gamme mini-g rev">
+    <img src="img/produits/floralove-creme.webp" alt="Soin visage Floralove de Fleur's" loading="lazy" width="600" height="600">
+    <div>
+     <p class="sur">Soins visage aux fleurs</p>
+     <h3>Fleur's</h3>
+     <p>Une marque professionnelle qui puise dans les fleurs une beauté à la fois scientifique, poétique et sensorielle. Sa ligne Floralove, parfumée de mimosa, de pivoine et de nectar de poire, apporte fraîcheur et bonne mine.</p>
+     <p class="gm">À l'institut : le soin visage Floralove, 1 h 10 · 99 €.</p>
+    </div>
+   </article>
+   <article class="gamme mini-g rev">
+    <img src="img/produits/midi12-creme-visage.webp" alt="Crème solaire visage SPF50+ Midi12" loading="lazy" width="600" height="600">
+    <div>
+     <p class="sur">Soins solaires</p>
+     <h3>Midi12</h3>
+     <p>Une gamme solaire née dans la baie de La Baule et fabriquée en France : des formules vegan, biodégradables à 95 %, pensées pour protéger la peau et respecter l'océan. Une belle alliée sous le soleil de La Réunion.</p>
+     <p class="gm">Disponible en institut : je vous conseille avec plaisir.</p>
+    </div>
+   </article>
+  </div>
+
+  <p class="partenaires rev">Je travaille aussi avec <b>Bloomea</b>, pour la technologie Néolift des soins anti-âge, et <b>Oxalia</b>, pour le rituel Jambes légères.</p>
+ </div>
+</section>
+
+<section class="avis" id="avis">
+ <div class="wrap">
+  <div class="rev"><p class="sur">Elles en parlent</p><h2>Les avis <em>Google</em></h2><div class="note5"><b>5,0</b><span class="etoiles" aria-label="5 étoiles sur 5">★★★★★</span><span>22 avis</span></div></div>
+  <div class="g">
+   <blockquote class="rev">« […] Un relâchement total, une expérience unique […] avec sa douceur et la précision de ses gestes, ce sont toutes les tensions qui s'envolent. »<cite>Laure</cite></blockquote>
+   <blockquote class="rev">« […] Chaleureuse, souriante, à l'écoute et prend le temps d'expliquer les soins et de conseiller. Les soins sont de grande qualité (les épilations, le massage corps signature Les Embruns…) et sont réalisés avec professionnalisme et douceur. »<cite>Laïla</cite></blockquote>
+   <blockquote class="rev">« Un seul mot : incroyable. Merci infiniment Léa pour ce moment magique […] j'ai passé un moment exceptionnel. »<cite>Émilie</cite></blockquote>
+  </div>
+  <div class="btns rev"><a class="btn ligne" href="https://www.google.com/maps/search/?api=1&amp;query=Institut+les+embruns+%C3%89tang-Sal%C3%A9" target="_blank" rel="noopener">Lire tous les avis</a></div>
+ </div>
+</section>
+
+<section class="pratique" id="pratique">
+ <div class="wrap g">
+  <div class="rev">
+   <p class="sur">Infos pratiques</p>
+   <h2>Venez vous faire <em>chouchouter</em></h2>
+   <a class="tel" href="tel:+262693464351">0693 46 43 51</a>
+   <address>8 rue du Four à Chaux<br>97427 L'Étang-Salé-les-Bains</address>
+   <div class="horaires">
+    <span><b>Mardi au vendredi</b>9 h – 12 h · 13 h 30 – 17 h 30</span>
+    <span><b>Samedi</b>9 h – 12 h · 13 h 30 – 17 h</span>
+    <span><b>Sur rendez-vous</b>pause des fêtes du 23 décembre au 9 janvier</span>
+   </div>
+   <div class="btns">
+    <a class="btn plein" href="sms:+262693464351">Envoyer un message</a>
+    <a class="btn ligne" href="tel:+262693464351">Appeler</a>
+   </div>
+  </div>
+  <div class="rev"><iframe title="Plan d'accès à l'Institut Les Embruns" loading="lazy" src="https://www.google.com/maps?q=Institut+les+embruns,+8+rue+du+Four+%C3%A0+Chaux,+97427+L%27%C3%89tang-Sal%C3%A9&amp;output=embed"></iframe></div>
+ </div>
+</section>
+
+<footer><div class="wrap"><p>© 2026 Institut Les Embruns · 8 rue du Four à Chaux, 97427 L'Étang-Salé-les-Bains</p><p class="credit">Site réalisé par Atma Digital</p></div></footer>
+
+<dialog class="film" id="film" aria-label="Le soin Kobido en vidéo">
+ <button class="fermer" type="button" id="fermer">Fermer ✕</button>
+ <video id="vfilm" controls playsinline preload="none" poster="img/kobido-poster.webp"></video>
+</dialog>
+<script>
+(()=>{const v=document.getElementById('vhero'),d=document.getElementById('film'),vf=document.getElementById('vfilm');
+const calme=matchMedia('(prefers-reduced-motion: reduce)');
+const regle=()=>{if(calme.matches){v.removeAttribute('autoplay');v.pause()}else{v.play().catch(()=>{})}};regle();calme.addEventListener('change',regle);
+document.getElementById('voir').addEventListener('click',()=>{if(!vf.src)vf.src='video/kobido.mp4';v.pause();if(d.showModal)d.showModal();else d.setAttribute('open','');vf.play().catch(()=>{})});
+const ferme=()=>{vf.pause();d.close?d.close():d.removeAttribute('open')};
+document.getElementById('fermer').addEventListener('click',ferme);
+d.addEventListener('click',e=>{if(e.target===d)ferme()});
+d.addEventListener('close',()=>{vf.pause();if(!calme.matches)v.play().catch(()=>{})});})();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vu');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rev').forEach(f=>io.observe(f));
+const f=document.getElementById('fcadeau');let canal='sms';
+f.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>canal=b.dataset.canal));
+f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);
+ const q=d.get('quoi');
+ let t=q.startsWith('J\'aimerais')?'Bonjour Léa, je souhaite offrir un bon cadeau et j\'aimerais votre conseil':`Bonjour Léa, je souhaite offrir un bon cadeau : ${q}`;
+ if(d.get('montant'))t+=` (${d.get('montant')})`;
+ if(d.get('pour'))t+=`, pour ${d.get('pour')}`;
+ t+=`. Merci, ${d.get('de')}`;
+ const m=encodeURIComponent(t);
+ location.href=canal==='wa'?`https://wa.me/262693464351?text=${m}`:`sms:+262693464351?&body=${m}`;});
+</script>
+</body>
+</html>
