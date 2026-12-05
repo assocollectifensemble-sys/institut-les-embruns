@@ -93,13 +93,6 @@ dialog.film .fermer{display:block;margin:0 0 .6rem auto;min-height:44px;padding:
 .bienfaits h3{font-size:1.3rem;color:var(--rose);margin-bottom:.5rem}
 .bienfaits ul{list-style:none;color:#cfdedc;display:grid;gap:.6rem}
 .bienfaits li b{color:#fff;font-weight:600}
-.avant{margin-top:3rem;background:var(--ecume);color:var(--encre);border-radius:20px;padding:clamp(1.5rem,4vw,2.4rem)}
-.avant h3{font-size:1.5rem}
-.avant ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.2rem;counter-reset:a}
-.avant li{counter-increment:a}
-.avant li::before{content:counter(a,upper-roman);display:block;font-family:"Fraunces",serif;color:var(--lagon);font-size:1.1rem}
-.avant b{font-family:"Fraunces",serif;font-weight:400;font-style:italic;font-size:1.15rem;display:block}
-.avant span{color:var(--gris);font-size:.95rem}
 .moment .cartes{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2rem}
 .carte{background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .carte .imgs{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:minmax(0,1fr);gap:4px;height:240px;overflow:hidden}
@@ -187,7 +180,7 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
  .barre nav{display:none}
  .hero .g,.kob-g,.fiches,.moment .cartes,.cadeau .g,.pratique .g,.bienfaits{grid-template-columns:1fr}
  .hero .g{padding-top:2rem}
- .avant ol,.avis .g,.gtete,.duo,.engag,.deux{grid-template-columns:1fr}
+ .avis .g,.gtete,.duo,.engag,.deux{grid-template-columns:1fr}
  .produits{grid-template-columns:1fr 1fr;gap:.8rem}
  .produit:last-child{grid-column:span 2;display:grid;grid-template-columns:44% 1fr;column-gap:.9rem;align-items:center}
  .produit:last-child img{grid-row:span 5}
@@ -196,6 +189,8 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
  .cert img{max-height:320px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}}
+.bfdet{margin-top:1.4rem;border-top:1px solid rgba(233,201,196,.4)}.bfdet summary,.bfdet small{color:#fff}.bfdet details{border-bottom:0}.bfdet summary{border:1.5px solid rgba(255,255,255,.85);border-radius:18px;padding:1rem 1.2rem 1rem 1.4rem;background:rgba(255,255,255,.08);transition:background .3s}.bfdet summary:hover{background:rgba(255,255,255,.16)}.bfdet summary::after{content:"+";flex:0 0 auto;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#fff;color:var(--lagon-f);font-size:1.7rem;line-height:1}.bfdet .ouvrir{display:block;font-style:normal;margin:.35rem 0 0;font-family:"Karla",sans-serif;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;opacity:.9}.bfdet details[open] .ouvrir{display:none}.bfdet .bienfaits{margin-top:.6rem;padding-bottom:1rem}.valid{color:var(--lagon-f);font-weight:600}.maison{margin-top:1.1rem;border-top:1px solid #e6dcd0;padding-top:.9rem}.mps{display:grid;gap:.6rem;margin-top:.5rem}.mp{display:grid;grid-template-columns:72px 1fr;gap:.8rem;align-items:center}.mp img{width:72px;height:72px;border-radius:10px;object-fit:cover;background:#fcf3ee}.mp h4{font-family:'Karla',sans-serif;font-size:.92rem;font-weight:600;line-height:1.25}.mpx{font-family:'Fraunces',serif;color:var(--lagon-f);font-size:1.05rem}
+.resa{margin-top:2rem;padding:1.6rem;border-radius:18px;background:#fff;box-shadow:0 8px 28px rgba(31,76,80,.1)}.resa h3{font-family:'Fraunces',serif;font-size:1.5rem;color:var(--lagon-f)}.resa p{margin:.4rem 0 1rem}.resa form{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem}.resa .full,.resa .btns{grid-column:1/-1}.resa label{display:grid;gap:.25rem;font-size:.9rem}.resa input,.resa textarea{font:inherit;padding:.7rem .8rem;border:1px solid #d9cfc2;border-radius:10px}@media(max-width:640px){.resa form{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -215,11 +210,6 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
    <p class="sur">Institut de beauté · L'Étang-Salé-les-Bains</p>
    <h1>Institut <em>Les Embruns</em></h1>
    <p class="lead">Kobido, soins du visage, massages et épilations, tout près de l'océan. Je vous reçois sur rendez-vous et je prends tout le temps qu'il faut pour vous.</p>
-   <div class="btns">
-    <a class="btn plein" href="sms:+262693464351">Envoyer un message</a>
-    <a class="btn ligne" href="tel:+262693464351">Appeler</a>
-   </div>
-   <p class="wa">Plutôt WhatsApp ? <a href="https://wa.me/262693464351">Écrire sur WhatsApp</a></p>
   </div>
   <div class="video">
    <video id="vhero" autoplay muted loop playsinline preload="metadata" poster="img/kobido-poster.webp" width="720" height="406" aria-label="Extrait : je pratique le Kobido à l'institut"><source src="video/kobido-boucle.mp4" type="video/mp4"></video>
@@ -244,7 +234,7 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
    </div>
    <figure class="cert rev">
     <img src="img/certificat.webp" alt="Remise de mon certificat de praticienne en Authentique Kobido®" loading="lazy" width="900" height="1200">
-    <figcaption>Formée auprès de Nathalie Mèmeteau, maître-enseignante de l'École du Kobido®.</figcaption>
+    <figcaption>Formée auprès de Nathalie Mémeteau, maître-enseignante de l'École du Kobido®.</figcaption>
    </figure>
   </div>
   <div class="fiches">
@@ -252,7 +242,7 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
     <div class="t"><div><p class="duree">1 heure</p><h3>Kobido® <em>Essentiel</em></h3></div><span class="prix">95 €</span></div>
     <p>Le massage du visage, au cœur du Kobido : idéal pour une première découverte, ou pour entretenir l'éclat entre deux séances.</p>
     <ul>
-     <li>Accueil à la japonaise, serviette chaude</li>
+     <li>Accueil à la japonaise, avec l'<i>oshibori</i> (serviette chaude)</li>
      <li>Massage Kobido du visage</li>
      <li>Réveil de la microcirculation</li>
      <li>Soin de clôture apaisant</li>
@@ -260,11 +250,10 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
    </article>
    <article class="fiche sig rev">
     <div class="t"><div><p class="duree">1 h 30</p><h3>Kobido® <em>Signature</em></h3></div><span class="prix">125 €</span></div>
-    <p>Le geste part du cou et du décolleté, puis remonte vers le visage. Un effet liftant naturel, et un moment hors du temps.</p>
     <ul>
-     <li>Accueil à la japonaise, serviette chaude</li>
-     <li>Massage du cou, du décolleté et du visage</li>
-     <li>Drainage et stimulation des points de pression</li>
+     <li>Accueil à la japonaise, avec l'<i>oshibori</i> (serviette chaude)</li>
+     <li>Massage du visage, du décolleté et du cou</li>
+     <li>Drainage et stimulation des points d'acupression des méridiens du visage</li>
      <li>Soin de clôture apaisant</li>
     </ul>
    </article>
@@ -281,7 +270,10 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
   </div>
 
   <p class="bf-intro rev">Vous découvrez le Kobido ? Ce massage du visage prend soin de <b>votre beauté</b> comme de <b>votre bien-être</b>, en douceur.</p>
-  <div class="bienfaits rev">
+  <div class="acc bfdet rev">
+   <details>
+    <summary><span>Les bienfaits du Kobido®<small>beauté, santé et vitalité</small><em class="ouvrir">Cliquez pour découvrir</em></span></summary>
+  <div class="bienfaits">
    <div><h3>Beauté</h3><ul>
     <li><b>Un effet liftant naturel</b> : le visage gagne en tonicité et en fermeté.</li>
     <li><b>Rides et ridules lissées</b> : le massage aide la peau à retrouver douceur et souplesse.</li>
@@ -294,16 +286,9 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
     <li><b>Des tensions relâchées</b> : visage, nuque et épaules se détendent.</li>
    </ul></div>
   </div>
-
-  <div class="avant rev">
-   <p class="sur">Avant votre séance</p>
-   <h3>Trois attentions pour en profiter pleinement</h3>
-   <ol>
-    <li><b>Venez démaquillée</b><span>si vous le pouvez. Dans tous les cas, votre peau est préparée avant le soin.</span></li>
-    <li><b>Parlez-moi de votre peau</b><span>un soin récent, une sensibilité particulière : le Kobido s'adapte à vous.</span></li>
-    <li><b>Offrez-vous un peu d'avance</b><span>quelques minutes pour poser votre journée et arriver tout en douceur.</span></li>
-   </ol>
+   </details>
   </div>
+
  </div>
 </section>
 
@@ -320,16 +305,18 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
      <p class="meta">45 min · 65 €</p>
      <p>Un drainage esthétique des jambes, suivi de l'enveloppement « Frissons glacés » d'Oxalia, à la vigne rouge, au marron d'Inde, au petit houx et au menthol naturel. Vos jambes retrouvent légèreté et fraîcheur.</p>
      <ul><li><b>Modelage crânien de 10 minutes offert</b></li><li>La fraîcheur continue chez vous avec le spray « Frissons glacés »</li></ul>
+    <div class="maison"><p class="sur">Pour prolonger le soin chez vous</p><div class="mps"><article class="mp"><img src="img/produits/oxalia-gelee-fraicheur.webp" alt="Gelée fraîcheur jambes légères Oxalia" loading="lazy" width="300" height="300"><div><h4>Gelée fraîcheur jambes légères</h4><p class="gm">Oxalia · bio</p><p class="mpx">28 €</p></div></article></div></div>
     </div>
    </article>
    <article class="carte rev">
     <!-- Floralove : la photo du soin envoyée par Léa remplacera img/floralove.webp (ou rituel.webp), même cadre -->
-    <div class="imgs"><img src="img/rituel.webp" alt="Rituel de soin Fleur's" loading="lazy" width="880" height="1100"><img src="img/floralove.webp" alt="Soin Floralove de Fleur's" loading="lazy" width="568" height="568"></div>
+    <div class="imgs"><img src="img/rituel.webp" alt="Rituel de soin Fleur's" loading="lazy" width="880" height="1100"><img src="img/affiche-floralove.webp" alt="Affiche du soin visage Floralove de Fleur's, 1 h de soin" loading="lazy" width="768" height="960"></div>
     <div class="c">
      <p class="sur">Soin visage Fleur's</p>
      <h3>Floralove</h3>
      <p class="meta">1 h 10 · 99 €</p>
      <p>Un soin visage tout en fleurs, adapté à chaque saison et à chaque moment de la vie, pour une peau lumineuse et hydratée. La routine Floralove se prolonge ensuite à la maison.</p>
+    <div class="maison"><p class="sur">Pour prolonger le soin chez vous</p><div class="mps"><article class="mp"><img src="img/produits/fleurs-concentre-prebiotique.webp" alt="Concentré floral prébiotique Floralove" loading="lazy" width="300" height="300"><div><h4>Concentré floral prébiotique</h4><p class="gm">Fleur's · Floralove</p><p class="mpx">69,05 €</p></div></article><article class="mp"><img src="img/produits/floralove-creme.webp" alt="Crème florale vitaminée Floralove" loading="lazy" width="300" height="300"><div><h4>Crème florale vitaminée</h4><p class="gm">Fleur's · Floralove</p><p class="mpx">69,05 €</p></div></article><article class="mp"><img src="img/produits/fleurs-micro-exfoliant.webp" alt="Soin floral micro-exfoliant Floralove" loading="lazy" width="300" height="300"><div><h4>Soin floral micro-exfoliant · 125 ml</h4><p class="gm">Fleur's · Floralove</p><p class="mpx">35,55 €</p></div></article></div></div>
     </div>
    </article>
   </div>
@@ -344,35 +331,41 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
     <summary><span>Kobido®<small>massage japonais du visage</small></span></summary>
     <div class="lignes">
      <div class="l"><b>Kobido® Essentiel</b><span class="p">95 €</span><span class="d"><i>1 h.</i> Massage du visage.</span></div>
-     <div class="l"><b>Kobido Signature</b><span class="p">125 €</span><span class="d"><i>1 h 30.</i> Massage du cou, du décolleté et du visage.</span></div>
+     <div class="l"><b>Kobido Signature</b><span class="p">125 €</span><span class="d"><i>1 h 30.</i> Massage du visage, du décolleté et du cou.</span></div>
      <div class="l"><b>Kobido Premium</b><span class="p">135 €</span><span class="d">Nettoyage, gommage, masque + 1 h de massage.</span></div>
     </div>
    </details>
    <details>
     <summary><span>Soins visage Phytocéane<small>les Destinations</small></span></summary>
     <div class="lignes">
-     <div class="l"><b>Destination Océan</b><span class="p">99 €</span><span class="d"><i>1 h 20 · soin jeunesse.</i> À la criste marine et au wakamé bio, pour une peau visiblement plus jeune.</span></div>
+     <div class="l"><b>Destination Océan</b><span class="p">99 €</span><span class="d"><i>1 h 20 · soin jeunesse.</i> À la criste marine et au wakamé bio, pour une peau visiblement plus jeune. Le contour des yeux est inclus (massage et masque).</span></div>
      <div class="l"><b>Destination Dunes</b><span class="p">85 €</span><span class="d"><i>1 h · éclat et taches.</i> Au lys des sables bio : un teint lumineux et unifié.</span></div>
      <div class="l"><b>Destination Jaïpur</b><span class="p">85 €</span><span class="d"><i>1 h · peaux sèches.</i> À l'huile de carthame bio, un soin profondément nourrissant.</span></div>
-     <div class="l"><b>Destination Fjord</b><span class="p">85 €</span><span class="d"><i>1 h · peaux déshydratées.</i> À l'eau d'Islande : une peau oxygénée, fraîche et éclatante.</span></div>
+     <div class="l"><b>Destination Fjord</b><span class="p">85 €</span><span class="d"><i>1 h · peaux ternes et déshydratées.</i> À l'eau d'Islande : une peau oxygénée, fraîche et éclatante.</span></div>
      <div class="l"><b>Destination Patagonia</b><span class="p">80 €</span><span class="d"><i>1 h · peaux mixtes à grasses.</i> Au maté bio : une peau nette et purifiée.</span></div>
      <div class="l"><b>Destination Yucatan</b><span class="p">80 €</span><span class="d"><i>1 h · peaux sensibles.</i> À l'aloe vera bio : une peau apaisée et confortable.</span></div>
      <div class="l"><b>Destination Shirakami</b><span class="p">80 €</span><span class="d"><i>1 h · peaux déshydratées.</i> À l'eau d'Aosa bio, un soin hydratant et sensoriel.</span></div>
-     <div class="l"><b>Précision regard</b><span class="p">30 €</span><span class="d"><i>20 min.</i> Un contour des yeux reposé et lissé. En complément de votre soin visage ou seul, et aussi en cure.</span></div>
+     <div class="l"><b>Précision regard</b><span class="p">30 €</span><span class="d"><i>20 min.</i> Un contour des yeux reposé et lissé. Seul : 30 €. En complément de votre soin visage : 20 €. Cure de 5 séances : 120 €, soit 30 € offerts.</span></div>
     </div>
    </details>
    <details>
     <summary><span>Soins visage Les Embruns</span></summary>
     <div class="lignes">
      <div class="l"><b>Bulle de bien-être</b><span class="p">125 €</span><span class="d"><i>1 h 30.</i> Un soin du visage et un modelage du corps, ajustés à vos envies.</span></div>
-     <div class="l"><b>Soin visage spécial ado</b><span class="p">65 €</span><span class="d"><i>1 h.</i> Une peau nette et lumineuse, et les bons gestes à garder à la maison.</span></div>
+     <div class="l"><b>Soin visage spécial ado</b><span class="p">65 €</span><span class="d"><i>1 h.</i> Une peau nette et lumineuse, avec extraction des comédons (points noirs) et les bons gestes à garder à la maison.</span></div>
      <div class="l"><b>Les Embruns désaltérant</b><span class="p">53 €</span><span class="d"><i>40 min.</i> Un effet bonne mine immédiat.</span></div>
+    </div>
+   </details>
+   <details>
+    <summary><span>Soins visage Fleur's<small>Floralove</small></span></summary>
+    <div class="lignes">
+     <div class="l"><b>Soin visage Floralove</b><span class="p">99 €</span><span class="d"><i>1 h 10.</i> Un soin visage tout en fleurs, adapté à chaque saison et à chaque moment de la vie, pour une peau lumineuse et hydratée.</span></div>
     </div>
    </details>
    <details>
     <summary><span>Néolift anti-âge<small>technologie Bloomea</small></span></summary>
     <div class="lignes">
-     <div class="l"><b>Global anti-âge avec masque</b><span class="p">139 €</span><span class="d"><i>1 h 30 · visage, cou et décolleté.</i> Nettoyage de peau, gommage, Néolift et masque. Cure de 6 séances : 820 €.</span></div>
+     <div class="l"><b>Global anti-âge avec masque</b><span class="p">139 €</span><span class="d"><i>1 h 30 · visage, cou et décolleté.</i> Cure de 6 séances : 784 €.</span></div>
      <div class="l"><b>Visage, ou cou &amp; décolleté, avec masque</b><span class="p">95 €</span><span class="d"><i>50 min.</i> Cure de 6 séances : 520 €.</span></div>
      <div class="l"><b>Express visage</b><span class="p">69 €</span><span class="d"><i>30 min.</i> Cure de 6 séances : 390 €.</span></div>
      <p class="note">Une peau drainée et éclatante, des traits lissés, des contours liftés et raffermis.</p>
@@ -382,9 +375,9 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
     <summary><span>Massages &amp; bien-être</span></summary>
     <div class="lignes">
      <div class="l"><b>Massage Les Embruns</b><span class="p">119 €</span><span class="d"><i>1 h 20 · le massage signature.</i> Des gestes continus comme des vagues douces, pour retrouver une belle sensation d'équilibre.<span class="bf">Pour vous ressourcer pleinement, du corps à l'esprit.</span></span></div>
-     <div class="l"><b>Destination Bali</b><span class="p">80 €</span><span class="d"><i>1 h.</i> Enveloppement du corps puis massage nourrissant au jasmin.<span class="bf">Un massage délassant ; avec l'enveloppement, votre peau ressort hydratée et nourrie.</span></span></div>
-     <div class="l"><b>Destination Émeraude</b><span class="p">80 €</span><span class="d"><i>1 h.</i> Massage relaxant au thé vert bio et aux pierres chaudes.<span class="bf">Pour vous laisser envelopper par la chaleur et vous détendre en profondeur.</span></span></div>
-     <div class="l"><b>Massage corps harmonisant</b><span class="p">75 €</span><span class="d"><i>1 h.</i> Un lâcher-prise total, pour le corps comme pour l'esprit.<span class="bf">Pour relâcher les tensions et retrouver un esprit apaisé.</span></span></div>
+     <div class="l"><b>Destination Bali</b><span class="p">80 €</span><span class="d"><i>1 h.</i> Enveloppement du corps puis massage nourrissant au baume fondant au jasmin.<span class="bf">Un massage délassant ; avec l'enveloppement, votre peau ressort hydratée et nourrie.</span></span></div>
+     <div class="l"><b>Destination Émeraude</b><span class="p">80 €</span><span class="d"><i>1 h.</i> Massage relaxant au baume fondant au thé vert bio et aux pierres chaudes.<span class="bf">Pour vous laisser envelopper par la chaleur et vous détendre en profondeur.</span></span></div>
+     <div class="l"><b>Massage corps harmonisant</b><span class="p">75 €</span><span class="d"><i>1 h.</i> Un lâcher-prise total, pour le corps comme pour l'esprit. Parfum au choix, selon vos envies.<span class="bf">Pour relâcher les tensions et retrouver un esprit apaisé.</span></span></div>
      <div class="l"><b>Modelage du cuir chevelu</b><span class="p">65 €</span><span class="d"><i>50 min.</i> Évacue stress et fatigue.</span></div>
     </div>
    </details>
@@ -421,7 +414,26 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
     </div>
    </details>
   </div>
-  <p class="note rev">Le détail des soins Kobido et des soins du moment vous attend plus haut. Une question sur un soin ? Je vous conseille avec plaisir par message.</p>
+  <div class="resa rev" id="reserver">
+   <h3>Réserver ou poser une question</h3>
+   <p>Choisissez votre soin, je vous réponds avec plaisir pour fixer un rendez-vous.</p>
+   <div class="btns">
+    <a class="btn plein" href="tel:+262693464351">Appeler Léa</a>
+    <a class="btn ligne" href="sms:+262693464351">Envoyer un SMS</a>
+    <a class="btn ligne" href="https://wa.me/262693464351">WhatsApp</a>
+   </div>
+   <form id="fresa">
+    <label>Votre prénom et nom<input name="de" autocomplete="name" required></label>
+    <label>Votre téléphone<input name="tel" type="tel" autocomplete="tel" inputmode="tel" required></label>
+    <label class="full">Le soin qui vous intéresse<input name="soin" placeholder="ex. Kobido Signature, Néolift…"></label>
+    <label class="full">Vos disponibilités ou votre question<textarea name="msg" rows="3"></textarea></label>
+    <div class="btns">
+     <button class="btn plein" type="submit" data-canal="mail" data-mail>Envoyer par e-mail</button>
+     <button class="btn ligne" type="submit" data-canal="wa">Envoyer par WhatsApp</button>
+    </div>
+   </form>
+  </div>
+  <p class="note rev">Le détail des soins Kobido et des soins du moment vous attend plus haut. Une question sur un soin ? Je vous conseille avec plaisir par message, ou par téléphone : appelez-moi quand vous le souhaitez.</p>
  </div>
 </section>
 
@@ -431,7 +443,7 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
   <div class="rev">
    <p class="sur">Bons cadeaux</p>
    <h2>Offrez un moment <em>de douceur</em></h2>
-   <p class="lead">Un soin ou un montant au choix, valable 4 mois. Remplissez ces quelques lignes : je reçois votre demande et je vous envoie tout pour la finaliser.</p>
+   <p class="lead">Un soin ou un montant au choix. Remplissez ces quelques lignes : je reçois votre demande et je vous envoie tout pour la finaliser.</p>
    <form id="fcadeau">
     <label class="full">Ce que vous offrez
      <select name="quoi" required>
@@ -445,18 +457,21 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
       <option>J'aimerais un conseil</option>
      </select>
     </label>
-    <label>Votre prénom<input name="de" autocomplete="given-name" required></label>
-    <label>Pour qui ?<input name="pour" placeholder="Prénom de la personne"></label>
+    <label>Votre prénom et nom<input name="de" autocomplete="name" required></label>
+    <label class="full">Pour qui ? (prénom et nom de la personne qui reçoit le soin)<input name="pour" required></label>
+    <label class="full">Téléphone de la personne qui reçoit le soin<input name="tel" type="tel" autocomplete="off" inputmode="tel" required></label>
     <label class="full">Montant (pour un montant libre)<input name="montant" inputmode="numeric" placeholder="ex. 80 €"></label>
     <div class="btns">
      <button class="btn plein" type="submit" data-canal="sms">Envoyer ma demande</button>
-     <button class="btn ligne" type="submit" data-canal="wa">Par WhatsApp</button>
+     <button class="btn ligne" type="submit" data-canal="wa">Envoyer par WhatsApp</button>
+     <button class="btn ligne" type="submit" data-canal="mail" data-mail>Par e-mail</button>
     </div>
    </form>
    <div class="etapes">
     <span>1. Votre demande m'arrive directement.</span>
     <span>2. Vous réglez par simple virement.</span>
     <span>3. Votre bon arrive, prêt à offrir.</span>
+    <span class="valid">Bon cadeau valable 4 mois.</span>
    </div>
   </div>
  </div>
@@ -486,6 +501,9 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
     <ul>
      <li><b>Destination Costa Rica</b> : pour l'achat d'une brume pour le corps ou d'un soin nutritif pour le corps, <b>un savon offert</b>.</li>
      <li><b>Destination Zanzibar</b> : pour l'achat d'une brume pour le corps ou d'une crème lactée, <b>une gelée de douche fondante offerte</b>.</li>
+     <li><b>Crème hydra-apaisante à l'aloe vera bio</b> (58,70 €) : <b>une trousse de toilette Phytocéane et une bougie « Jardin d'été » offertes</b>.</li>
+     <li><b>Crème lissante anti-rides à la criste marine bio</b> (71,10 €) : <b>une trousse de toilette Phytocéane et une bougie « Jardin d'été » offertes</b>.</li>
+     <li><b>Offre découverte à 19 €</b> : une crème éclat hydra-oxygénante Fjord (15 ml) et un nectar hydratant corps au jasmin (15 ml), avec <b>un pochon et un savon mains et corps « Jardin d'été » offerts</b>.</li>
     </ul>
    </div>
    <div class="produits">
@@ -531,12 +549,33 @@ footer .credit{font-size:.74rem;opacity:.75;margin-top:.3rem}
      <p class="gm">Destination Costa Rica</p>
      <p class="px"><span>100 g</span><b>Offert</b></p>
     </article>
+    <article class="produit">
+     <img src="img/produits/offre-decouverte.webp" alt="Offre découverte Phytocéane" loading="lazy" width="600" height="600">
+     <span class="pastille">Offre des fêtes</span>
+     <h4>Offre découverte</h4>
+     <p class="gm">Crème éclat + nectar corps jasmin, pochon et savon offerts</p>
+     <p class="px"><span>2 × 15 ml</span><b>19 €</b></p>
+    </article>
+    <article class="produit">
+     <img src="img/produits/creme-hydra-apaisante.webp" alt="Crème hydra-apaisante Phytocéane à l'aloe vera bio" loading="lazy" width="600" height="600">
+     <span class="pastille">Offre des fêtes</span>
+     <h4>Crème hydra-apaisante à l'aloe vera bio</h4>
+     <p class="gm">Trousse de toilette et bougie offertes</p>
+     <p class="px"><span>Soin visage</span><b>58,70 €</b></p>
+    </article>
+    <article class="produit">
+     <img src="img/produits/creme-lissante.webp" alt="Crème lissante rides Phytocéane à la criste marine bio" loading="lazy" width="600" height="600">
+     <span class="pastille">Offre des fêtes</span>
+     <h4>Crème lissante anti-rides à la criste marine bio</h4>
+     <p class="gm">Trousse de toilette et bougie offertes</p>
+     <p class="px"><span>Soin visage</span><b>71,10 €</b></p>
+    </article>
    </div>
   </div>
 
   <div class="duo">
    <article class="gamme mini-g rev">
-    <img src="img/produits/floralove-creme.webp" alt="Soin visage Floralove de Fleur's" loading="lazy" width="600" height="600">
+    <img src="img/fleurs-floralove-visage.webp" alt="Soin visage Floralove de Fleur's, visage détendu parmi les pétales de rose" loading="lazy" width="600" height="600">
     <div>
      <p class="sur">Soins visage aux fleurs</p>
      <h3>Fleur's</h3>
@@ -609,13 +648,19 @@ d.addEventListener('click',e=>{if(e.target===d)ferme()});
 d.addEventListener('close',()=>{vf.pause();if(!calme.matches)v.play().catch(()=>{})});})();
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vu');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.rev').forEach(f=>io.observe(f));
+const MAIL='lesembruns.institut@gmail.com';const SMS=document.querySelector('a[href^="sms:"]').getAttribute('href');
+if(!MAIL)document.querySelectorAll('[data-mail]').forEach(b=>b.remove());
+function go(c,t,obj){const m=encodeURIComponent(t);location.href=c==='wa'?`https://wa.me/262693464351?text=${m}`:c==='mail'?`mailto:${MAIL}?subject=${encodeURIComponent(obj)}&body=${m}`:`${SMS}?&body=${m}`}
+const fr=document.getElementById('fresa');let canalr='wa';
+fr.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>canalr=b.dataset.canal));
+fr.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(fr);let t='Bonjour Léa, je souhaite prendre rendez-vous';if(d.get('soin'))t+=` pour : ${d.get('soin')}`;if(d.get('msg'))t+=`. ${d.get('msg')}`;t+=`. Merci, ${d.get('de')} (${d.get('tel')})`;go(canalr,t,'Rendez-vous');});
 const f=document.getElementById('fcadeau');let canal='sms';
 f.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>canal=b.dataset.canal));
 f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);
  const q=d.get('quoi');
  let t=q.startsWith('J\'aimerais')?'Bonjour Léa, je souhaite offrir un bon cadeau et j\'aimerais votre conseil':`Bonjour Léa, je souhaite offrir un bon cadeau : ${q}`;
  if(d.get('montant'))t+=` (${d.get('montant')})`;
- if(d.get('pour'))t+=`, pour ${d.get('pour')}`;
+ if(d.get('pour'))t+=`, pour ${d.get('pour')} (téléphone : ${d.get('tel')})`;
  t+=`. Merci, ${d.get('de')}`;
  const m=encodeURIComponent(t);
  location.href=canal==='wa'?`https://wa.me/262693464351?text=${m}`:`sms:+262693464351?&body=${m}`;});
