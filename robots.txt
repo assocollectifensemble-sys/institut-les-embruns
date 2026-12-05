@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://institut-les-embruns.re/sitemap.xml
+Sitemap: https://lesembruns-institut.re/sitemap.xml
